@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ESB Smart Meter",
+        "data": {
+          "username": "Benutzername",
+          "password": "Passwort",
+          "mprn": "MPRN"
+        }
+      },
+      "reauth_confirm": {
+        "title": "ESB Smart Meter",
+        "description": "ESB hat das Passwort für {username} (MPRN {mprn}) abgelehnt. Gib das aktuelle Passwort ein.",
+        "data": {
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "ESB hat den Benutzernamen oder das Passwort abgelehnt.",
+      "cannot_connect": "Die Anmeldung bei ESB oder der Datenabruf ist fehlgeschlagen. Einzelheiten findest du in den Protokollen."
+    },
+    "abort": {
+      "already_configured": "Diese MPRN ist bereits eingerichtet.",
+      "reauth_successful": "Das Passwort wurde aktualisiert."
+    }
+  }
+}
